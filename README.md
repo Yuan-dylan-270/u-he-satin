@@ -69,3 +69,4 @@ U He Satin reports its latency to the host, so your DAW compensates automaticall
 U He Satin is a Windows audio plugin developed by its respective vendor. Windows, VST, and DAW names are trademarks of their owners and are referenced for compatibility only.
 
 <!-- m:0272b8aa2f -->
+
